@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Практичні цифрові поради, безкоштовні інструменти та зрозумілі інструкції українською.">
+<meta name="theme-color" content="#10243a">
+<title>Розумний Старт — корисне простою мовою</title>
+<style>
+:root{--navy:#10243a;--green:#176b58;--ink:#17283b;--muted:#627287;--bg:#f4f7fb;--line:#e2e9f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(125deg,#10243a,#176b58);color:white;padding:22px 20px 58px}
+nav,.hero,main{max-width:1060px;margin:auto}nav{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.logo{font-weight:850;font-size:1.2rem;letter-spacing:.2px}nav a{color:#e6f4ef;text-decoration:none;margin-left:17px;font-size:.95rem}
+.hero{padding-top:52px}.eyebrow{color:#b8e5d6;font-size:.78rem;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.08;max-width:750px;margin:13px 0}
+.hero p{max-width:670px;color:#e4efeb;font-size:1.1rem}.cta{display:inline-block;margin-top:10px;background:white;color:#145442;padding:12px 18px;border-radius:11px;text-decoration:none;font-weight:800}
+main{padding:38px 20px 64px}.intro{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+h2{font-size:1.7rem;line-height:1.2;margin:0 0 8px}.muted{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:17px;margin-top:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:22px;box-shadow:0 7px 24px #10243a08}
+.tag{display:inline-block;background:#e7f4ef;color:#176b58;padding:4px 10px;border-radius:30px;font-size:.77rem;font-weight:800}
+h3{font-size:1.18rem;line-height:1.3;margin:12px 0 8px}.card p{color:var(--muted);margin:0 0 13px}
+.card a{color:#176b58;font-weight:800;text-decoration:none}.card a:hover{text-decoration:underline}
+.article{margin-top:19px}.article ol{padding-left:22px}.article li{margin:8px 0}
+.note{background:#eaf1f8;border-left:4px solid #4d7da8;border-radius:12px;padding:18px 20px;margin-top:25px}
+footer{background:var(--navy);color:#dce7ee;text-align:center;padding:26px 20px}footer p{max-width:850px;margin:5px auto;font-size:.9rem}
+.small{font-size:.88rem;color:var(--muted)}
+@media(max-width:600px){nav a{margin:0 12px 0 0}.hero{padding-top:34px}}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <div class="logo">✦ Розумний Старт</div>
+    <div><a href="#materials">Матеріали</a><a href="#about">Про сайт</a></div>
+  </nav>
+  <section class="hero">
+    <div class="eyebrow">Практично · зрозуміло · українською</div>
+    <h1>Цифрові можливості — без складних слів</h1>
+    <p>Прості інструкції про штучний інтелект, корисні онлайн-інструменти та безпеку в інтернеті. Почни з малого й використовуй технології з користю.</p>
+    <a class="cta" href="#materials">Переглянути матеріали ↓</a>
+  </section>
+</header>
+<main>
+  <section id="materials">
+    <div class="intro">
+      <div><h2>Корисні матеріали</h2><p class="muted">Перші практичні інструкції для щоденного життя.</p></div>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <span class="tag">Штучний інтелект</span>
+        <h3>Як отримувати кращі відповіді від ШІ</h3>
+        <p>Чотири прості складові хорошого запиту та приклад, який можна використати одразу.</p>
+        <a href="#ai">Читати інструкцію →</a>
+      </article>
+      <article class="card">
+        <span class="tag">Робота й навчання</span>
+        <h3>Як скласти зрозуміле резюме</h3>
+        <p>Що додати до резюме, як описати досвід і перевірити документ перед відправленням.</p>
+        <a href="#cv">Читати інструкцію →</a>
+      </article>
+      <article class="card">
+        <span class="tag">Кібербезпека</span>
+        <h3>Як розпізнати інтернет-шахрайство</h3>
+        <p>Ознаки підозрілих повідомлень і правила, які допоможуть не втратити гроші та дані.</p>
+        <a href="#safety">Читати інструкцію →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="ai" class="card article">
+    <h2>Як отримувати кращі відповіді від ШІ</h2>
+    <p>Щоб відповідь була кориснішою, сформулюй запит за чотирма пунктами:</p>
+    <ol>
+      <li><b>Завдання:</b> чітко напиши, що потрібно зробити.</li>
+      <li><b>Контекст:</b> поясни, для кого потрібен результат і що важливо врахувати.</li>
+      <li><b>Формат:</b> попроси список, таблицю, короткий текст або покрокову інструкцію.</li>
+      <li><b>Тон і рівень:</b> уточни, чи пояснювати простою мовою, офіційно або докладно.</li>
+    </ol>
+    <p><b>Приклад запиту:</b> «Поясни основи кібербезпеки простою українською для новачка. Дай п'ять порад і короткий приклад до кожної».</p>
+  </section>
+
+  <section id="cv" class="card article">
+    <h2>Як скласти зрозуміле резюме</h2>
+    <ol>
+      <li>Вкажи ім'я, місто та зручний спосіб зв'язку.</li>
+      <li>Коротко опиши досвід роботи, освіту й навички.</li>
+      <li>Замість загальних фраз наведи конкретні приклади виконаних завдань.</li>
+      <li>Перевір орфографію, контакти та збережи документ у PDF.</li>
+    </ol>
+    <p class="small">Не додавай паролі, PIN-коди, банківські дані чи зайві персональні відомості.</p>
+  </section>
+
+  <section id="safety" class="card article">
+    <h2>Як розпізнати інтернет-шахрайство</h2>
+    <ol>
+      <li>Тебе кваплять і вимагають негайно переказати гроші.</li>
+      <li>Просять пароль, PIN-код або код підтвердження з SMS.</li>
+      <li>Посилання веде на адресу, схожу на офіційну, але з помилками.</li>
+      <li>Обіцяють гарантований прибуток без ризику або подарунок за передоплату.</li>
+      <li>Просять встановити невідому програму чи надати віддалений доступ до пристрою.</li>
+    </ol>
+    <p>Якщо сумніваєшся — не натискай посилання. Самостійно відкрий офіційний сайт або зателефонуй за перевіреним номером.</p>
+  </section>
+
+  <section id="about" class="note">
+    <b>Про «Розумний Старт»</b>
+    <p>Незалежний інформаційний проєкт українською мовою. Ми пояснюємо цифрові інструменти просто та без перебільшень. Перед використанням будь-якого сервісу перевіряй його умови, тарифи й політику конфіденційності.</p>
+  </section>
+  <p class="small" style="margin-top:20px">Це стартова версія сайту. Матеріали потрібно регулярно оновлювати, а будь-які партнерські посилання чи рекламу — додавати лише після реєстрації в відповідних програмах і з чітким маркуванням.</p>
+</main>
+<footer>
+  <p><b>Розумний Старт</b> · Корисні цифрові знання українською</p>
+  <p>© 2026. Інформаційний проєкт. Усі матеріали мають ознайомчий характер.</p>
+</footer>
+</body>
+</html>
