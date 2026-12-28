@@ -3,206 +3,127 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Розумний Старт — прості інструкції про штучний інтелект, безкоштовні цифрові інструменти, онлайн-безпеку та можливості заробітку.">
-  <meta name="theme-color" content="#10243a">
-  <title>Розумний Старт — корисні цифрові поради</title>
+  <meta name="description" content="Розумний Старт — прості поради про технології, інтернет, корисні програми та можливості онлайн.">
+  <title>Розумний Старт — корисне простою мовою</title>
   <style>
-    :root { --navy:#10243a; --blue:#2563eb; --mint:#dff7ed; --ink:#172638; --muted:#5b6b7c; --paper:#f5f8fc; --white:#fff; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--paper); line-height:1.65; }
-    a { color:#174fc4; }
-    .top { background:linear-gradient(125deg,#10243a,#174b75); color:white; padding:22px 18px 64px; }
-    nav,.hero,.wrap { max-width:1060px; margin:auto; }
-    nav { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
-    .brand { font-weight:800; letter-spacing:.3px; font-size:1.15rem; color:white; text-decoration:none; }
-    nav a:not(.brand) { color:#e8f1ff; text-decoration:none; margin-left:16px; font-size:.94rem; }
-    .hero { padding-top:54px; }
-    .eyebrow { color:#a9e8d0; font-weight:700; text-transform:uppercase; letter-spacing:1.4px; font-size:.78rem; }
-    h1 { font-size:clamp(2.2rem,6vw,4rem); line-height:1.08; margin:12px 0; max-width:760px; }
-    .hero p { color:#e0eaf5; font-size:1.12rem; max-width:680px; }
-    .cta { display:inline-block; background:#a9e8d0; color:#10243a; padding:12px 19px; border-radius:12px; font-weight:800; text-decoration:none; margin-top:12px; }
-    .wrap { padding:34px 18px 70px; }
-    .intro { display:flex; justify-content:space-between; align-items:end; gap:20px; flex-wrap:wrap; margin-bottom:18px; }
-    h2 { font-size:1.8rem; margin:0 0 8px; color:var(--navy); }
-    .muted { color:var(--muted); margin:0; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(245px,1fr)); gap:16px; }
-    .card { background:white; border:1px solid #e3eaf2; border-radius:17px; padding:21px; box-shadow:0 8px 24px rgba(16,36,58,.045); }
-    .num { display:inline-grid; place-items:center; width:34px; height:34px; border-radius:10px; background:var(--mint); color:#126044; font-weight:800; }
-    .card h3 { margin:12px 0 7px; font-size:1.15rem; color:var(--navy); line-height:1.3; }
-    .card p { margin:0 0 12px; color:var(--muted); }
-    .card a { font-weight:750; text-decoration:none; }
-    article { background:white; border:1px solid #e3eaf2; border-radius:18px; padding:clamp(20px,4vw,34px); margin-top:22px; }
-    article h2 { margin-bottom:12px; }
-    article h3 { color:var(--navy); margin:22px 0 7px; }
-    article li { margin:7px 0; padding-left:3px; }
-    .tip { background:#eff7ff; border-left:4px solid var(--blue); padding:13px 16px; border-radius:8px; margin:16px 0; }
-    .warning { background:#fff8e8; border-left:4px solid #d99a20; padding:13px 16px; border-radius:8px; margin:16px 0; }
-    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
-    .links a { display:inline-block; background:#eef4ff; border-radius:9px; padding:8px 11px; text-decoration:none; font-weight:700; }
-    footer { background:#10243a; color:#d9e5f2; padding:28px 18px; text-align:center; }
-    footer p { margin:5px auto; max-width:760px; }
-    .small { font-size:.9rem; color:#657589; }
-    .top { position:relative; overflow:hidden; }
-    .top:after { content:""; position:absolute; width:340px; height:340px; border:1px solid rgba(255,255,255,.12); border-radius:50%; right:-110px; top:80px; box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 70px rgba(255,255,255,.025); pointer-events:none; }
-    nav, .hero { position:relative; z-index:1; }
-    nav { padding:8px 0 14px; }
-    nav a:not(.brand) { padding:8px 11px; border-radius:9px; transition:background .2s; }
-    nav a:not(.brand):hover { background:rgba(255,255,255,.12); }
-    .hero { padding-bottom:10px; }
-    .hero p { line-height:1.75; }
-    .cta { box-shadow:0 8px 22px rgba(0,0,0,.16); transition:transform .2s, box-shadow .2s; }
-    .cta:hover { transform:translateY(-2px); box-shadow:0 12px 26px rgba(0,0,0,.2); }
-    .searchbar { display:flex; gap:10px; max-width:520px; margin:18px 0 22px; }
-    .searchbar input { width:100%; min-width:0; padding:12px 14px; border:1px solid #d7e1ed; border-radius:11px; font:inherit; background:#fff; color:var(--ink); }
-    .searchbar input:focus { outline:3px solid #bfdbfe; border-color:#2563eb; }
-    .card { transition:transform .2s, box-shadow .2s; }
-    .card:hover { transform:translateY(-3px); box-shadow:0 14px 30px rgba(16,36,58,.09); }
-    .card[hidden] { display:none; }
-    .article-label { display:inline-block; color:#176044; background:#e5f7ef; border-radius:999px; padding:4px 10px; font-size:.78rem; font-weight:750; margin-bottom:10px; }
-    article { scroll-margin-top:18px; box-shadow:0 8px 24px rgba(16,36,58,.035); }
-    article p, article li { max-width:820px; }
-    .backtop { display:inline-block; margin-top:18px; font-weight:750; text-decoration:none; }
-    .contact { background:#eaf2fb; border:1px solid #d9e6f4; border-radius:18px; padding:22px; margin-top:24px; }
-    .contact h2 { font-size:1.45rem; }
-    :focus-visible { outline:3px solid #60a5fa; outline-offset:3px; }
-    @media(max-width:600px) { nav a:not(.brand) { margin-left:0; margin-right:5px; } .hero { padding-top:36px; } .searchbar { margin-top:14px; } .wrap { padding-left:14px; padding-right:14px; } article { border-radius:14px; } }
+    :root{--bg:#f5f7fb;--ink:#172033;--muted:#667085;--brand:#2457d6;--brand2:#163eaa;--card:#fff;--line:#e5eaf3;--soft:#eaf0ff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+    .nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .logo{font-size:1.25rem;font-weight:850;letter-spacing:-.5px;color:var(--brand)}.logo span{color:var(--ink)}
+    .links{display:flex;gap:24px;align-items:center}.links a{font-weight:650;color:#475467}.links a:hover{color:var(--brand)}
+    .menu{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 12px;font-size:1.15rem}
+    .hero{padding:68px 0 54px;background:linear-gradient(135deg,#eaf0ff,#f8faff 65%,#e6f6ff)}
+    .hero-inner{max-width:760px}.eyebrow{display:inline-block;background:#fff;color:var(--brand);padding:6px 12px;border-radius:999px;font-size:.82rem;font-weight:750}
+    h1{font-size:clamp(2.1rem,5vw,3.7rem);line-height:1.1;letter-spacing:-1.7px;margin:18px 0}
+    .hero p{font-size:1.12rem;color:#526078;max-width:650px;margin:0 0 25px}
+    .btn{display:inline-block;background:var(--brand);color:#fff;padding:12px 19px;border-radius:12px;font-weight:750;border:0;cursor:pointer}.btn:hover{background:var(--brand2)}
+    main{padding:42px 0 70px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:22px}
+    h2{font-size:1.8rem;letter-spacing:-.6px;margin:0}.sub{color:var(--muted);margin:5px 0 0}
+    .tools{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 25px}
+    .search{flex:1;min-width:220px;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;outline:none}
+    .search:focus{border-color:var(--brand);box-shadow:0 0 0 3px #2457d61c}
+    .chips{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1px solid var(--line);background:#fff;color:#475467;padding:8px 13px;border-radius:999px;cursor:pointer;font:inherit;font-size:.9rem}
+    .chip.active,.chip:hover{background:var(--soft);border-color:#c9d7ff;color:var(--brand);font-weight:700}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;min-height:260px;box-shadow:0 5px 20px #18264a08}
+    .tag{font-size:.76rem;font-weight:800;color:var(--brand);background:var(--soft);padding:5px 10px;border-radius:999px;align-self:flex-start}
+    .article h3{font-size:1.2rem;line-height:1.3;margin:16px 0 8px}.article p{color:var(--muted);margin:0 0 18px}
+    .read{margin-top:auto;color:var(--brand);font-weight:800;cursor:pointer;background:none;border:0;padding:0;text-align:left;font:inherit}
+    .empty{grid-column:1/-1;background:#fff;border:1px dashed var(--line);padding:28px;border-radius:16px;color:var(--muted);text-align:center}
+    .info{margin-top:52px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+    .info h2{font-size:1.45rem}.info p{color:var(--muted);margin-bottom:0}
+    footer{background:#172033;color:#d6deed;padding:25px 0}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.foot small{color:#aebbd1}
+    dialog{border:0;border-radius:18px;padding:0;width:min(650px,92vw);box-shadow:0 20px 70px #0004}dialog::backdrop{background:#10182899}
+    .modal{padding:28px}.modal h2{font-size:1.6rem;margin:14px 0}.modal p{color:#475467}.close{float:right;border:0;background:#eef2f8;border-radius:9px;padding:7px 11px;cursor:pointer;font-size:1rem}
+    @media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.nav{min-height:62px}.menu{display:block}.links{display:none;position:absolute;top:61px;left:0;right:0;background:#fff;padding:16px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:14px}.links.open{display:flex}.hero{padding:48px 0 42px}.grid{grid-template-columns:1fr}.section-head{display:block}.info{grid-template-columns:1fr;padding:22px}}
   </style>
 </head>
 <body>
-<header class="top">
-  <nav>
-    <a class="brand" href="#">✦ Розумний Старт</a>
-    <div><a href="#articles">Статті</a><a href="#about">Про сайт</a></div>
-  </nav>
-  <div class="hero">
-    <div class="eyebrow">Прості цифрові навички для щоденного життя</div>
-    <h1>Почни розумніше.<br>Рухайся вперед.</h1>
-    <p>Зрозумілі інструкції про штучний інтелект, корисні безкоштовні інструменти, онлайн-безпеку та чесні способи шукати можливості в інтернеті.</p>
-    <a class="cta" href="#articles">Читати корисні поради ↓</a>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Розумний <span>Старт</span></a>
+    <button class="menu" id="menuBtn" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+    <nav class="links" id="navLinks">
+      <a href="#articles">Статті</a><a href="#about">Про нас</a><a href="#contact">Контакти</a>
+    </nav>
   </div>
 </header>
-
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <span class="eyebrow">Знання, які допомагають щодня</span>
+    <h1>Почни розумно.<br>Рухайся вперед.</h1>
+    <p>Прості та практичні матеріали про технології, корисні програми, безпеку в інтернеті й можливості онлайн — зрозумілою українською.</p>
+    <a class="btn" href="#articles">Переглянути статті</a>
+  </div>
+</section>
 <main class="wrap">
   <section id="articles">
-    <div class="intro">
-      <div><h2>П’ять матеріалів для старту</h2><p class="muted">Без складних слів — коротко, практично та українською.</p></div>
+    <div class="section-head"><div><h2>Корисні статті</h2><p class="sub">Обирай тему або знайди потрібне через пошук.</p></div></div>
+    <div class="tools">
+      <input class="search" id="searchInput" type="search" placeholder="Пошук статей..." aria-label="Пошук статей">
     </div>
-    <label class="searchbar"><input id="articleSearch" type="search" placeholder="Знайти статтю за темою…" aria-label="Пошук статей"></label>
-    <p id="searchStatus" class="small" aria-live="polite">Показано всі 5 матеріалів.</p>
-    <div class="grid" id="articleGrid">
-      <div class="card"><span class="num">01</span><h3>Як користуватися ChatGPT безкоштовно</h3><p>Як ставити запитання, просити пояснення, перекладати й готувати тексти.</p><a href="#chatgpt">Читати статтю →</a></div>
-      <div class="card"><span class="num">02</span><h3>Заробіток в інтернеті без вкладень</h3><p>Реалістичні напрямки, з яких можна почати без купівлі курсів чи товарів.</p><a href="#income">Читати статтю →</a></div>
-      <div class="card"><span class="num">03</span><h3>10 корисних безкоштовних інструментів</h3><p>Сервіси для документів, дизайну, файлів, спілкування та навчання.</p><a href="#tools">Читати статтю →</a></div>
-      <div class="card"><span class="num">04</span><h3>Як не потрапити на інтернет-шахраїв</h3><p>Ознаки обману та прості правила захисту акаунтів і грошей.</p><a href="#safety">Читати статтю →</a></div>
-      <div class="card"><span class="num">05</span><h3>Як створити сайт безкоштовно</h3><p>Короткий огляд GitHub Pages та основних кроків публікації.</p><a href="#website">Читати статтю →</a></div>
+    <div class="chips" id="filters">
+      <button class="chip active" data-filter="Усі">Усі теми</button>
+      <button class="chip" data-filter="Штучний інтелект">Штучний інтелект</button>
+      <button class="chip" data-filter="Заробіток">Заробіток</button>
+      <button class="chip" data-filter="Програми">Програми</button>
+      <button class="chip" data-filter="Безпека">Безпека</button>
+      <button class="chip" data-filter="Інтернет">Інтернет</button>
     </div>
+    <div class="grid" id="articleGrid" style="margin-top:20px"></div>
   </section>
-
-  <article id="chatgpt">
-    <span class="article-label">Штучний інтелект</span>
-    <h2>1. Як користуватися ChatGPT безкоштовно</h2>
-    <p>ChatGPT — помічник на основі штучного інтелекту. Він може пояснювати складні теми простими словами, допомагати з ідеями, перекладом, планами та чернетками текстів. Безкоштовний доступ має обмеження, які можуть змінюватися.</p>
-    <h3>Як отримати кращу відповідь</h3>
-    <ol>
-      <li>Напиши конкретно, що потрібно зробити.</li>
-      <li>Додай контекст: для кого текст, яка тема та який потрібен обсяг.</li>
-      <li>Вкажи бажаний стиль: простими словами, офіційно, коротко або докладно.</li>
-      <li>Якщо відповідь не підходить, попроси переробити й уточни, що саме змінити.</li>
-    </ol>
-    <div class="tip"><strong>Приклад запиту:</strong> «Поясни, як працює електронний підпис, простими словами. Дай три приклади та короткий підсумок».</div>
-    <p>Перевіряй важливі факти, дати, закони й фінансову інформацію за надійними джерелами. Не вводь у чат паролі, дані банківських карток або конфіденційну інформацію.</p>
-    <div class="links"><a href="https://chatgpt.com/" target="_blank" rel="noopener">Відкрити ChatGPT</a><a href="https://help.openai.com/" target="_blank" rel="noopener">Довідка ChatGPT</a></div>
-  </article>
-
-  <article id="income">
-    <span class="article-label">Можливості онлайн</span>
-    <h2>2. Заробіток в інтернеті без вкладень: з чого почати</h2>
-    <p>Заробляти без стартового капіталу іноді можливо, але це не означає «легкі гроші». Зазвичай потрібні час, навички, пошук замовників і відповідальність. Дохід не гарантований.</p>
-    <h3>Напрямки для початківця</h3>
-    <ul>
-      <li><strong>Тексти:</strong> написання описів товарів, простих дописів або редагування текстів, якщо добре володієш мовою.</li>
-      <li><strong>Переклад:</strong> невеликі переклади, якщо впевнено знаєш обидві мови; результат варто перевіряти.</li>
-      <li><strong>Допомога з таблицями та документами:</strong> форматування, перенесення даних, упорядкування файлів.</li>
-      <li><strong>Простий дизайн:</strong> оголошення, презентації та дописи за допомогою безкоштовних шаблонів.</li>
-      <li><strong>Онлайн-репетиторство або консультації:</strong> якщо маєш предметні знання, які можеш підтвердити.</li>
-    </ul>
-    <h3>План на перший тиждень</h3>
-    <ol>
-      <li>Обери одну послугу, яку реально вмієш виконувати.</li>
-      <li>Зроби 2–3 приклади робіт для портфоліо.</li>
-      <li>Склади короткий опис послуги й чесно вкажи, що саме входить у роботу.</li>
-      <li>Шукай невеликі замовлення на перевірених майданчиках та уважно читай умови.</li>
-      <li>Починай із невеликих завдань і домовляйся про оплату та строки письмово.</li>
-    </ol>
-    <div class="warning"><strong>Обережно:</strong> не плати «за доступ до вакансії», «страховий внесок» чи обіцяну активацію заробітку. Не передавай коди з SMS, дані картки або доступ до банкінгу. Обіцянки гарантованого великого доходу без роботи — тривожний сигнал.</div>
-    <p class="small">Це інформаційні поради, а не гарантія працевлаштування чи доходу. Перевіряй репутацію замовника та правила платформи.</p>
-  </article>
-
-  <article id="tools">
-    <span class="article-label">Корисні сервіси</span>
-    <h2>3. Десять корисних безкоштовних інструментів</h2>
-    <p>Нижче — сервіси, які мають безкоштовні можливості. У деяких є платні функції, ліміти або потреба створити обліковий запис; умови можуть змінюватися.</p>
-    <ol>
-      <li><strong><a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a></strong> — відповіді на запитання, пояснення, ідеї та чернетки.</li>
-      <li><strong><a href="https://www.canva.com/" target="_blank" rel="noopener">Canva</a></strong> — дизайн дописів, простих презентацій та оголошень.</li>
-      <li><strong><a href="https://docs.google.com/" target="_blank" rel="noopener">Google Документи</a></strong> — створення текстів онлайн.</li>
-      <li><strong><a href="https://sheets.google.com/" target="_blank" rel="noopener">Google Таблиці</a></strong> — списки, облік і прості розрахунки.</li>
-      <li><strong><a href="https://drive.google.com/" target="_blank" rel="noopener">Google Диск</a></strong> — зберігання та обмін файлами з безкоштовним лімітом.</li>
-      <li><strong><a href="https://www.photopea.com/" target="_blank" rel="noopener">Photopea</a></strong> — редагування зображень у браузері.</li>
-      <li><strong><a href="https://www.remove.bg/" target="_blank" rel="noopener">remove.bg</a></strong> — видалення фону з фото з обмеженнями безкоштовного режиму.</li>
-      <li><strong><a href="https://www.deepl.com/translator" target="_blank" rel="noopener">DeepL</a></strong> — переклад текстів із доступними безкоштовними лімітами.</li>
-      <li><strong><a href="https://www.capcut.com/" target="_blank" rel="noopener">CapCut</a></strong> — монтаж відео; доступність функцій залежить від версії та регіону.</li>
-      <li><strong><a href="https://www.adobe.com/acrobat/online.html" target="_blank" rel="noopener">Adobe Acrobat Online</a></strong> — окремі інструменти для роботи з PDF.</li>
-    </ol>
-    <div class="tip">Порада: не встановлюй невідомі програми за рекламними посиланнями. Завантажуй застосунки з офіційних сайтів або магазинів програм.</div>
-  </article>
-
-  <article id="safety">
-    <span class="article-label">Онлайн-безпека</span>
-    <h2>4. Як захистити себе від інтернет-шахраїв</h2>
-    <p>Шахраї часто створюють відчуття терміновості: лякають блокуванням рахунку, обіцяють виграш або просять негайно перейти за посиланням.</p>
-    <h3>Сім важливих правил</h3>
-    <ol>
-      <li>Нікому не повідомляй PIN-код, CVV, пароль і коди підтвердження з SMS чи застосунку.</li>
-      <li>Не переходь за підозрілими посиланнями з повідомлень. Відкривай сайт банку самостійно через офіційний застосунок або адресу.</li>
-      <li>Увімкни двофакторну автентифікацію там, де це можливо.</li>
-      <li>Використовуй різні надійні паролі для важливих акаунтів.</li>
-      <li>Перевіряй адресу сайту та назву відправника — шахраї маскуються під відомі компанії.</li>
-      <li>Не встановлюй програми віддаленого доступу на прохання незнайомців, які нібито «допомагають із банком».</li>
-      <li>Якщо переказав гроші шахраям, негайно зв'яжися з банком через офіційний номер і звернися до поліції.</li>
-    </ol>
-    <div class="warning"><strong>Запам’ятай:</strong> працівник банку не має просити в тебе пароль, PIN, CVV або код підтвердження для «скасування шахрайської операції».</div>
-    <div class="links"><a href="https://cyberpolice.gov.ua/" target="_blank" rel="noopener">Кіберполіція України</a><a href="https://bank.gov.ua/ua/consumer-protection" target="_blank" rel="noopener">Поради НБУ споживачам</a></div>
-  </article>
-
-  <article id="website">
-    <span class="article-label">Створення сайтів</span>
-    <h2>5. Як створити сайт безкоштовно на GitHub Pages</h2>
-    <p>GitHub Pages дозволяє публікувати прості статичні сайти з HTML, CSS та JavaScript. Для публічного репозиторію доступний безкоштовний варіант GitHub Free. Власний домен купувати необов’язково: можна користуватися адресою, яку надає GitHub.</p>
-    <h3>Основні кроки</h3>
-    <ol>
-      <li>Створи обліковий запис на <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>.</li>
-      <li>Створи публічний репозиторій із назвою, наприклад, <code> мій-сайт </code> (краще латиницею, без пробілів).</li>
-      <li>Додай файл <code>index.html</code> у корінь репозиторію.</li>
-      <li>Відкрий Settings → Pages.</li>
-      <li>У розділі Build and deployment вибери Deploy from a branch, гілку <code>main</code> і папку <code>/(root)</code>, потім збережи.</li>
-      <li>Зачекай, поки GitHub завершить публікацію. Після цього з’явиться посилання на сайт.</li>
-    </ol>
-    <div class="tip">Якщо змінюєш сайт, онови файл <code>index.html</code> у репозиторії. Після збереження GitHub Pages автоматично збереже й опублікує оновлення, зазвичай після короткого очікування.</div>
-    <p>Докладні правила та можливі обмеження дивись в офіційній документації GitHub:</p>
-    <div class="links"><a href="https://docs.github.com/en/pages" target="_blank" rel="noopener">Документація GitHub Pages</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div>
-  </article>
-
-  <section id="about" style="margin-top:34px">
-    <h2>Про «Розумний Старт»</h2>
-    <p class="muted">Мета сайту — пояснювати цифрові інструменти та онлайн-безпеку простою українською мовою. Матеріали мають інформаційний характер. Перед важливими рішеннями перевіряй умови сервісів та інформацію в офіційних джерелах.</p>
+  <section class="info" id="about">
+    <div><h2>Про «Розумний Старт»</h2><p>Це простір корисних підказок для тих, хто хоче впевненіше користуватися сучасними технологіями, знаходити нові можливості та навчатися у власному темпі.</p></div>
+    <div id="contact"><h2>Зв’язок</h2><p>Маєш ідею для наступної статті або помітив неточність? Напиши нам: <a href="mailto:hello@rozumnyi-start.example" style="color:var(--brand);font-weight:750">hello@rozumnyi-start.example</a></p><p style="font-size:.86rem">Замініть цю адресу на свою робочу електронну пошту перед публікацією.</p></div>
   </section>
 </main>
-<footer>
-  <p><strong>✦ Розумний Старт</strong></p>
-  <p>Корисні цифрові навички починаються з маленького кроку.</p>
-  <p class="small" style="color:#b9c9d9">© 2026 Розумний Старт</p>
-</footer>
+<footer><div class="wrap foot"><strong>Розумний Старт</strong><small>© <span id="year"></span> Усі права захищено.</small></div></footer>
+<dialog id="articleDialog"><div class="modal"><button class="close" id="closeDialog" aria-label="Закрити">✕</button><span class="tag" id="modalTag"></span><h2 id="modalTitle"></h2><div id="modalBody"></div></div></dialog>
+<script>
+const articles = [
+ {tag:"Штучний інтелект",title:"Як користуватися ChatGPT безкоштовно",desc:"Що вміє безкоштовна версія та як ставити запитання, щоб отримувати корисні відповіді.",body:["ChatGPT може допомогти пояснити складну тему, скласти план, перекласти текст, підготувати чернетку листа або знайти ідеї. Почати можна з безкоштовного доступу на офіційному сайті чи в застосунку.","Щоб отримати кращу відповідь, коротко опиши завдання, додай потрібний контекст і зазнач бажаний формат. Не передавай конфіденційні дані та перевіряй важливу інформацію за надійними джерелами."]},
+ {tag:"Заробіток",title:"5 способів заробітку в інтернеті без стартового капіталу",desc:"Реалістичні напрямки, де головними ресурсами є час, навички та наполегливість.",body:["Можна розглянути фриланс (тексти, дизайн, переклад), онлайн-репетиторство, допомогу з веденням сторінок, створення цифрових матеріалів або продаж власних послуг.","Почни з того, що вже вмієш робити. Створи кілька прикладів робіт, домовляйся про умови письмово та перевіряй замовника. Не плати за обіцянку гарантованого працевлаштування чи швидкого прибутку. Дохід не гарантований."]},
+ {tag:"Програми",title:"10 корисних безкоштовних програм для телефона",desc:"Добірка категорій застосунків, які можуть стати в пригоді щодня.",body:["Для нотаток і списків — Google Keep або Microsoft OneNote; для документів — Google Документи; для файлів — Files by Google; для відеозв’язку — Google Meet або Zoom.","Також можуть бути корисні Google Maps для навігації, Microsoft Lens для сканування документів, Canva для простого дизайну, VLC для відтворення медіа та Bitwarden для керування паролями. Доступність окремих функцій може відрізнятися."]},
+ {tag:"Безпека",title:"Як захиститися від інтернет-шахраїв",desc:"Основні правила, які допоможуть уберегти гроші, акаунти та особисті дані.",body:["Не повідомляй нікому PIN-код, CVV, паролі та одноразові коди з SMS. Не переходь за підозрілими посиланнями й перевіряй адресу сайту перед введенням даних.","Увімкни двофакторну автентифікацію, використовуй унікальні паролі та встановлюй програми лише з офіційних магазинів. Якщо повідомлення нібито від банку викликає сумнів — самостійно зателефонуй за номером з офіційного сайту або картки."]},
+ {tag:"Інтернет",title:"Як створити власний сайт безкоштовно",desc:"Перші кроки для простої вебсторінки та її публікації в інтернеті.",body:["Для простого сайту можна створити файл index.html і розмістити його через GitHub Pages. Створи репозиторій, завантаж файл у головну гілку main та в налаштуваннях Pages обери публікацію з цієї гілки.","Після публікації перевір сайт на телефоні й комп’ютері. Перед запуском заміни демонстраційні контакти на власні та перевір усі посилання. Для складнішого сайту можуть знадобитися додаткові інструменти."]}
+];
+let activeFilter="Усі";
+const grid=document.getElementById("articleGrid"), search=document.getElementById("searchInput");
+function render(){
+ const q=search.value.trim().toLocaleLowerCase("uk");
+ const shown=articles.filter(a=>(activeFilter==="Усі"||a.tag===activeFilter)&&[a.title,a.desc,a.tag].join(" ").toLocaleLowerCase("uk").includes(q));
+ grid.innerHTML="";
+ if(!shown.length){grid.innerHTML='<div class="empty">Нічого не знайдено. Спробуй інше слово або тему.</div>';return}
+ shown.forEach(a=>{
+  const card=document.createElement("article");card.className="article";
+  const tag=document.createElement("span");tag.className="tag";tag.textContent=a.tag;
+  const h=document.createElement("h3");h.textContent=a.title;
+  const p=document.createElement("p");p.textContent=a.desc;
+  const b=document.createElement("button");b.className="read";b.textContent="Читати статтю →";b.addEventListener("click",()=>openArticle(a));
+  card.append(tag,h,p,b);grid.append(card);
+ });
+}
+function openArticle(a){
+ document.getElementById("modalTag").textContent=a.tag;document.getElementById("modalTitle").textContent=a.title;
+ const body=document.getElementById("modalBody");body.innerHTML="";
+ a.body.forEach(t=>{const p=document.createElement("p");p.textContent=t;body.append(p)});
+ document.getElementById("articleDialog").showModal();
+}
+search.addEventListener("input",render);
+document.getElementById("filters").addEventListener("click",e=>{
+ const b=e.target.closest("button[data-filter]");if(!b)return;
+ activeFilter=b.dataset.filter;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b));render();
+});
+document.getElementById("closeDialog").addEventListener("click",()=>document.getElementById("articleDialog").close());
+document.getElementById("articleDialog").addEventListener("click",e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
+const menuBtn=document.getElementById("menuBtn"),nav=document.getElementById("navLinks");
+menuBtn.addEventListener("click",()=>{const open=nav.classList.toggle("open");menuBtn.setAttribute("aria-expanded",String(open))});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menuBtn.setAttribute("aria-expanded","false")}));
+document.getElementById("year").textContent=new Date().getFullYear();
+render();
+</script>
 </body>
 </html>
